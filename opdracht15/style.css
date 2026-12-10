@@ -1,21 +1,29 @@
-body {
-    height: 100vh;
+* {
+    box-sizing: border-box;
     margin: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    padding: 0;
 }
 
-.open {
-    display: none;
-    font-size: 150px;
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.emoji {
+    font-size: 10rem;
     cursor: pointer;
+    user-select: none;
 }
 
 .closed {
     display: none;
-    font-size: 150px;
-    cursor: pointer;
+}
+
+.open {
+    display: none;
 }
 
 .active {
