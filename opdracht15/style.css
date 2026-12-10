@@ -1,0 +1,23 @@
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.open {
+    display: none;
+    font-size: 150px;
+    cursor: pointer;
+}
+
+.closed {
+    display: none;
+    font-size: 150px;
+    cursor: pointer;
+}
+
+.active {
+    display: block;
+}
